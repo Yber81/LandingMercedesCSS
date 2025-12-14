@@ -1,0 +1,529 @@
+@import url('https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+:root {
+    font-size: 18px;
+    scroll-behavior: smooth;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border-style: none;
+    list-style: none;
+    font-family: ABeeZee;
+    font-weight:lighter;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+body {
+  max-width: 1440px;  
+  height: 100vh;
+  margin: 0px auto;
+   
+} 
+header {
+    width: 100%;
+    max-width: 1440px;
+    height: 10vh;
+    background-color: #EEEEEE;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    z-index: 2;
+}
+.estrella {
+    margin-left: 4vw;
+    height: 5vh;
+}
+header > nav {
+    height: 100%;
+    width: 100%;
+    /* background-color: aqua; */
+}
+header > nav > ul {
+   /*  background-color: aqua; */
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.headernav >ul {
+    width: 70%;
+    justify-items: center; 
+    justify-content: space-evenly; 
+    font-size: 1rem;
+}
+.headernav {
+    height: 100%;
+    margin-left: 2vw;
+}
+.personalnav  {
+    height: 100%;
+    width: 20%;
+    display: flex;
+    justify-content: center;
+}
+.personalnav img {
+    width:30%; 
+} 
+.menu {
+    width: 30px;
+    display: none;    
+}
+main {
+    width: 100%;
+    background-color: #F5F5F5;
+    position: relative;
+}
+.portada {
+    width: 100%;
+}
+.portada div {
+    display: block;
+    position: absolute;
+    left: 3vw;
+    top: 12vh;;
+    color: white; 
+}
+.textosportada {
+    font-size: 1.6rem;  
+    height: 25vh;
+    display: flex;
+    align-content: flex-start;
+}
+.imgportada {
+    width: 100%;
+     height: 100%;
+     margin-top: 10vh;
+}
+.cards{
+    background-color: #EEEEEE;
+    width: 100%;
+    display: flex;
+    height: 100%;
+    justify-items: center;
+    align-items: center;
+    justify-content: space-around;
+    align-content: space-around;
+    flex-wrap: wrap;
+    gap:50px;
+    padding: 20px;
+}
+.card{
+    background-color: rgb(201, 201, 201);
+    width: 45%;
+    height: 45%;
+    min-height: 500px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.cardtextos{
+    width: 100%;
+    padding-left: 50px;
+    font-size: 1.2em;
+    
+    
+}
+.card img{
+    width: 80%;
+}
+
+.cardbotones {
+    width: 100%;
+    height: 10%;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+}
+.botonmoreinfo {
+    width: 30%;
+    min-height: 100%;
+    border-radius: 15px;
+    background-color: white;
+    text-decoration: none;
+    color: black;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2% 1%;   
+}
+.botoncolores {
+   width: 40%;
+   height: 100%;
+   display: flex;
+   justify-content: space-around;
+   align-content: center;
+}
+.botoncolores img {
+     background-color: rgb(201, 201, 201);
+     width: 30px;
+     height: 30PX;
+     height: 100%;
+}
+.store{
+    background-color: #EEEEEE;
+}
+.storetextos{
+    background-color: #EEEEEE;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 150px;
+    width: 100%;
+    padding: 5%;
+    margin-bottom: 50px;
+    gap: 20px;
+}
+.storetextos h2{
+    font-size: 2rem;
+}
+.storetextos p {
+    font-size: 1rem;
+    width: 100%;
+}
+.storemapa{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.storemapa img {
+    width: 100%;
+    height: 100%;
+}
+.storebusqueda {
+    background-color: rgba(195, 201, 199, 0.637);
+    position: absolute; 
+    width: 40%;
+    height: 40%;
+    margin: 20% 10%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-content: center;
+    justify-items: center;
+    align-items: center;
+}
+.storebusqueda H3 {
+    width: 60%;
+    color: white;
+    font-size: 2rem;
+}
+.botonbusqueda{
+    background-color: White;
+    display: flex;
+    width: 60%;
+    height: 20%;
+    border-radius: 10px;
+    color: black;
+    justify-content: center;
+    align-content: center;
+    justify-items: center;
+    align-items: center;
+    font-size: 1rem;
+}
+
+.minicards {
+    background-color: #EEEEEE;
+    height: 100%;
+    display: flex;
+    padding: 30px 0px;
+}
+.minicards ul {
+    height: 100%;
+    background-color: #EEEEEE;
+    display: flex;
+    align-items:center ;
+    overflow: scroll;
+    gap: 50px;
+    padding-left: 50px;
+}
+.minicard  {
+    width: 40vw;
+    height: 40vw;
+    background-color: rgb(201, 201, 201);
+    border-radius: 5%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    align-content: center;
+    padding: 2%;
+    margin-bottom: 50px;
+    font-size: 1.5rem;
+}
+.minicard img {
+    background-color: #a82424;
+    height: 60%; 
+    width: 90%;
+    object-fit:cover;
+}
+.minicard a {
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+}
+.redAsTemptation {
+    position: relative;
+}
+.redAsTemptation div {   
+    width: 30%;
+    position: absolute;
+    bottom:  10%;
+    left: 5%;
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    color:#F0F0F0 ;
+}
+.redAsTemptation div>h3{
+    font-size: 2rem;
+    margin-bottom: 5%;
+}
+.redAsTemptation img{
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+}
+.maybach {
+    height: 100%;
+    display: flex;
+}
+.maybach div {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-evenly;
+    align-items: flex-start;
+    justify-items:center;
+    padding: 5%;
+    font-size: 1.5rem
+}
+.maybach h2{
+    font-weight: normal;
+    font-size: 3rem;
+}
+ .maybach a {
+    font-size: 2rem;
+}
+.maybach img {
+    width: 40%;
+    object-fit: contain;
+    padding: 20px;
+}
+footer {
+    background-color: black ;
+    color: #F0F0F0;
+}
+.contactNow {
+    background-color: #444444;
+    height: 100px;
+    display: flex;
+    align-content:center;
+    align-items: center;
+    justify-content: space-evenly;
+    font-size: 1rem;
+}
+ .contactNow P {
+    width: 50%;
+ }
+.buttonContact{
+    background-color: white;
+    color: black;
+    height:4vw;
+    width: 12vw;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+.redes {
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-content: center;
+    align-items: center;
+    padding: 10px 0px;
+}
+ .redes :not(ul,li){
+    font-size: 1.2rem;
+ }
+ .subscribe{
+    width: 35%;
+    height: 40px;
+    outline: 1px solid;
+    border-radius: 20px;
+}
+ .subscribe p {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    padding-left: 5%;
+    font-size: 1rem;
+ }
+ .subscribe a{
+    background-color: white;
+    padding: 0px 30px;
+    height: 100%;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    font-size: 0.8rem;
+    color: black;
+ }   
+.redesSociales {
+    background-color: rgb(0, 0, 0);
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+.navegacion{
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding-bottom: 50px;
+}
+.navegacion li:first-child {
+    font-size: 2em;
+    font-weight: bold;
+    margin: 25px 0px; 
+}
+.navegacion li {
+    margin-bottom: 10px;
+    font-size:1rem;
+}
+@media (min-width:769px) and (max-width:1024px){
+   :root {
+    font-size: 13px;
+   }
+    .card {
+        min-height: 300px;
+        max-width: 450px;   
+    }
+    .card img{
+        max-width: 300px;
+        max-height: 300px;
+    }
+}
+@media (min-width:600px) and (max-width:768px){
+     :root {
+        font-size: 10px;
+     }
+     .headernav a{
+        width:50px ;
+     }
+     .card {
+        min-height: 250px;
+     }
+    .card img {
+        max-width: 250px;
+    }    
+    .botoncolores img {
+       width: 15px; 
+    }
+    .storetextos{
+        min-width: 500px;
+        height: 150px;
+    }
+}
+@media (min-width:220px) and (max-width:599px){
+     :root {
+        font-size: 9px;
+     }
+      header {
+        width: 100vw;
+     }
+     .headernav{
+        display: none;
+     }
+     header ul {
+        display: block;
+        position: absolute;
+        width: 60vw;
+        right: 0px;
+     }
+     .menu {
+        display:block;
+     }
+     .textosportada {
+       font-size: 0.8rem;
+     }
+    .card {
+       min-height: 200px;
+       width: 80%;
+    }
+    .card img {
+        max-width: 200px;
+    }    
+    .botoncolores {
+        display: none;
+    }
+    .storebusqueda {
+        width: 80%;
+        height: 80%;
+        margin: 10%;
+        align-self: center;
+    }
+    .minicard {
+        min-width: 80vw;
+        min-height: 90vw;
+        font-size: 1rem;
+        align-items: center;
+    }
+   .minicard img {
+        height: 60vw; 
+        width: 65vw;
+   }
+    .maybach div {
+        font-size: 1rem;
+    }
+    .redAsTemptation div{
+        width:50% ;
+        font-size: 1rem;
+    }
+    .redAsTemptation div>H3{
+        font-size: 1.5rem;
+        margin-bottom: 3%;
+    }
+    .maybach h2 {
+        font-size: 2rem;
+    }
+    .maybach a {
+        font-size: 1.5rem;
+    }
+    .buttonContact{
+    height:6vw;
+    width: 20vw;
+    font-size: 0.8rem;
+    }
+    .subscribe{
+        width: 80%;
+    }
+    .redesSociales {
+        width: 100vw;
+        gap: 10%;
+    }
+    .navegacion {
+        flex-direction: column;
+        align-content: center;  
+    }
+    .navegacion ul{
+        justify-items: center;
+    }
+}
